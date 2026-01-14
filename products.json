@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Beras 5kg",
+        "price": 60000,
+        "stock": 22,
+        "desc": "Beras berkualitas, cocok untuk keluarga"
+    },
+    {
+        "id": 2,
+        "name": "Gula Pasir 1kg",
+        "price": 15000,
+        "stock": 17,
+        "desc": "Gula pasir putih"
+    },
+    {
+        "id": 3,
+        "name": "Minyak Goreng 2L",
+        "price": 28000,
+        "stock": 20,
+        "desc": "Minyak goreng kemasan"
+    },
+    {
+        "id": 4,
+        "name": "Tepung Beras 1kg",
+        "price": 22000,
+        "stock": 15,
+        "desc": "Tepung beras halus, cocok untuk berbagai kue dan masakan keluarga"
+    },
+    {
+        "id": 5,
+        "name": "Telur Ayam 1kg",
+        "price": 30000,
+        "stock": 73,
+        "desc": "Telur segar berkualitas, cocok untuk masakan dan kue"
+    },
+    {
+        "id": 6,
+        "name": "Margarin 500 gram",
+        "price": 12000,
+        "stock": 25,
+        "desc": "Margarin lembut dengan aroma gurih, cocok untuk olesan dan memasak"
+    },
+    {
+        "id": 7,
+        "name": "Kopi Sachet",
+        "price": 2000,
+        "stock": 31,
+        "desc": "Kopi instan dengan aroma kuat, cocok diminum kapan saja"
+    },
+    {
+        "id": 8,
+        "name": "Kecap Manis",
+        "price": 8000,
+        "stock": 16,
+        "desc": "Kecap manis kental dengan rasa legit, cocok untuk tumisan dan sate"
+    },
+    {
+        "id": 9,
+        "name": "Roti Tawar",
+        "price": 13000,
+        "stock": 20,
+        "desc": "Roti tawar lembut, cocok untuk sarapan dan cemilan"
+    },
+    {
+        "id": 10,
+        "name": "Teh Celup",
+        "price": 5000,
+        "stock": 13,
+        "desc": "Teh celup praktis dengan aroma segar, cocok untuk minuman hangat setiap hari"
+    }
+]
